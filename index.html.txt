@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио — Ваше Имя</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 导航 -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Ваше Имя</a>
+      <div class="nav-links">
+        <a href="#works">Работы</a>
+        <a href="#about">Обо мне</a>
+        <a href="#contact">Контакты</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container">
+      <h1>Дизайнер, создающий понятные и выразительные работы</h1>
+      <p class="subtitle">Учебные проекты · Визуальный дизайн · UI/UX</p>
+      <a href="#works" class="btn">Смотреть работы</a>
+    </div>
+  </header>
+
+  <!-- 作品列表 -->
+  <section id="works" class="section">
+    <div class="container">
+      <h2>Избранные работы</h2>
+      <div class="works-grid" id="worksGrid">
+        <!-- 由 JS 动态渲染，或手动写卡片 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" class="section section-alt">
+    <div class="container">
+      <h2>Обо мне</h2>
+      <p>Здесь кратко опишите себя: образование, направление дизайна, навыки, инструменты. 2–4 предложения достаточно.</p>
+    </div>
+  </section>
+
+  <!-- 联系方式 -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Контакты</h2>
+      <p>Email: <a href="mailto:your@email.com">your@email.com</a></p>
+      <p>Behance / Dribbble / Telegram: 替换为你的链接</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Ваше Имя. Портфолио учебных работ.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
