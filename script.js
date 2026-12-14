@@ -1,24 +1,27 @@
-// 作品数据：替换成你自己的作品
+// Работы: замените названия, категории и пути к изображениям
 const works = [
   {
-    title: "Проект 1 — Название",
-    category: "Учебная работа · 2025",
+    title: "Проект 01 — Айдентика",
+    category: "Графический дизайн · 2025",
     image: "images/work1.jpg"
   },
   {
-    title: "Проект 2 — Название",
-    category: "UI-дизайн · 2025",
+    title: "Проект 02 — Плакат",
+    category: "Полиграфия · 2025",
     image: "images/work2.jpg"
   },
   {
-    title: "Проект 3 — Название",
-    category: "Брендинг · 2024",
+    title: "Проект 03 — Журнал",
+    category: "Вёрстка · 2024",
     image: "images/work3.jpg"
+  },
+  {
+    title: "Проект 04 — Упаковка",
+    category: "Полиграфия · 2024",
+    image: "images/work4.jpg"
   }
-  // 添加更多作品...
 ];
 
-// 渲染作品网格
 const grid = document.getElementById("worksGrid");
 
 if (grid) {
@@ -37,7 +40,7 @@ if (grid) {
     .join("");
 }
 
-// 平滑滚动（导航点击）
+// Плавная прокрутка
 document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
   anchor.addEventListener("click", function (e) {
     const target = document.querySelector(this.getAttribute("href"));

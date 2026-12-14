@@ -3,35 +3,89 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Портфолио — Скобелева Ульяна</title>
+  <title>Скобелева Ульяна — Портфолио</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Навигация -->
+
+  <!-- Верхняя панель -->
   <nav class="navbar">
     <div class="container nav-inner">
-      <a href="#" class="logo">Скобелева Ульяна</a>
+      <a href="#" class="logo">SKOBELEVA ULYANA</a>
       <div class="nav-links">
-        <a href="#works">Работы</a>
-        <a href="#about">Обо мне</a>
-        <a href="#contact">Контакты</a>
+        <a href="#works">РАБОТЫ</a>
+        <a href="#about">ОБО МНЕ</a>
+        <a href="#contact">КОНТАКТЫ</a>
       </div>
     </div>
   </nav>
 
-  <!-- Hero -->
+  <!-- Hero / Обложка -->
   <header class="hero">
     <div class="container">
-      <h1>Портфолио дизайнера</h1>
-      <p class="subtitle">Учебные проекты. Графический дизайн. Полиграфия.</p>
-      <a href="#works" class="btn">Смотреть работы</a>
+      <div class="hero-top">
+        <span class="label">PORTFOLIO / PRESENTATION</span>
+        <span class="label">2026</span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-title">
+          <h1 class="giant">RE-<br>SUME</h1>
+          <p class="hero-subtitle">Портфолио дизайнера</p>
+          <p class="hero-desc">Учебные проекты. Графический дизайн. Полиграфия.</p>
+        </div>
+        <div class="hero-photo">
+          <div class="photo-placeholder">
+            <!-- Замените на своё изображение: images/cover.jpg -->
+            <img src="images/cover.jpg" alt="Обложка портфолио">
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span class="label">DESIGN / TYPOGRAPHY / PRINT</span>
+        <a href="#works" class="btn">СМОТРЕТЬ РАБОТЫ ↓</a>
+      </div>
     </div>
   </header>
 
-  <!-- Работы -->
-  <section id="works" class="section">
+  <!-- Содержание -->
+  <section class="section contents-section">
     <div class="container">
-      <h2>Избранные работы</h2>
+      <div class="section-header">
+        <span class="label">01</span>
+        <h2>СОДЕРЖАНИЕ / CONTENTS</h2>
+      </div>
+      <div class="contents-grid">
+        <a href="#works" class="contents-item">
+          <span class="num">01</span>
+          <span class="name">ИЗБРАННЫЕ РАБОТЫ</span>
+          <span class="line"></span>
+        </a>
+        <a href="#about" class="contents-item">
+          <span class="num">02</span>
+          <span class="name">ОБО МНЕ / ABOUT ME</span>
+          <span class="line"></span>
+        </a>
+        <a href="#contact" class="contents-item">
+          <span class="num">03</span>
+          <span class="name">КОНТАКТЫ / GET IN TOUCH</span>
+          <span class="line"></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Работы -->
+  <section id="works" class="section works-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="label">02</span>
+        <h2>ИЗБРАННЫЕ РАБОТЫ / WORKS</h2>
+      </div>
       <div class="works-grid" id="worksGrid">
         <!-- Рендерится через script.js -->
       </div>
@@ -39,24 +93,76 @@
   </section>
 
   <!-- Обо мне -->
-  <section id="about" class="section section-alt">
+  <section id="about" class="section about-section">
     <div class="container">
-      <h2>Обо мне</h2>
-      <p>Здесь кратко опишите себя: образование, направление дизайна, навыки, инструменты. 2–4 предложения достаточно.</p>
+      <div class="section-header">
+        <span class="label">03</span>
+        <h2>ОБО МНЕ / ABOUT ME</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-photo">
+          <!-- Замените на своё фото: images/about.jpg -->
+          <img src="images/about.jpg" alt="Скобелева Ульяна">
+        </div>
+        <div class="about-text">
+          <div class="about-block">
+            <h3>ПРОФИЛЬ</h3>
+            <p>Дизайнер графики и полиграфии. Учебные проекты в области визуальной идентичности, вёрстки и печатной продукции.</p>
+          </div>
+          <div class="about-block">
+            <h3>НАВЫКИ</h3>
+            <ul class="skill-list">
+              <li>Графический дизайн</li>
+              <li>Полиграфия и допечатная подготовка</li>
+              <li>Типографика и вёрстка</li>
+              <li>Айдентика и брендинг</li>
+              <li>Adobe Illustrator / Photoshop / InDesign</li>
+            </ul>
+          </div>
+          <div class="about-block">
+            <h3>ОБРАЗОВАНИЕ</h3>
+            <p>Учебные проекты и курсовые работы по графическому дизайну и полиграфии. <br>2022–2026</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- Контакты -->
-  <section id="contact" class="section">
+  <section id="contact" class="section contact-section">
     <div class="container">
-      <h2>Контакты</h2>
-      <p>Telegram: <a href="https://t.me/addict_q" target="_blank" rel="noopener">@addict_q</a></p>
+      <div class="section-header">
+        <span class="label">04</span>
+        <h2>СВЯЗАТЬСЯ / GET IN TOUCH</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-block">
+            <span class="label">TELEGRAM</span>
+            <a href="https://t.me/addict_q" target="_blank" rel="noopener" class="contact-link">@addict_q</a>
+          </div>
+          <div class="contact-block">
+            <span class="label">СТАТУС</span>
+            <p>Открыта к предложениям и стажировкам</p>
+          </div>
+          <div class="contact-block">
+            <span class="label">ЛОКАЦИЯ</span>
+            <p>Россия</p>
+          </div>
+        </div>
+        <div class="contact-photo">
+          <img src="images/contact.jpg" alt="Скобелева Ульяна">
+        </div>
+      </div>
     </div>
   </section>
 
   <footer class="footer">
-    <div class="container">
-      <p>© 2026 Скобелева Ульяна. Портфолио учебных работ.</p>
+    <div class="container footer-inner">
+      <span>© 2026 СКОБЕЛЕВА УЛЬЯНА</span>
+      <span>ПОРТФОЛИО / PRESENTATION</span>
     </div>
   </footer>
 
