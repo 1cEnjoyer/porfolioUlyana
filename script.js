@@ -3,12 +3,12 @@ const works = [
   {
     title: "Проект 01 — Полиграфия",
     category: "Графический дизайн · 2025",
-    image: "work1.png"
+    image: "images/work1.png"
   },
   {
     title: "Проект 02 — Айдентика",
     category: "Полиграфия · 2025",
-    image: "work2.png"
+    image: "images/work2.png"
   },
   {
     title: "Проект 03 — Журнал",
