@@ -1,24 +1,24 @@
 // Работы: замените названия, категории и пути к изображениям
 const works = [
   {
-    title: "Проект 01 — Айдентика",
+    title: "Проект 01 — Полиграфия",
     category: "Графический дизайн · 2025",
-    image: "images/work1.jpg"
+    image: "work1.png"
   },
   {
-    title: "Проект 02 — Плакат",
+    title: "Проект 02 — Айдентика",
     category: "Полиграфия · 2025",
-    image: "images/work2.jpg"
+    image: "work2.png"
   },
   {
     title: "Проект 03 — Журнал",
     category: "Вёрстка · 2024",
-    image: "images/work3.jpg"
+    image: "images/work3.png"
   },
   {
     title: "Проект 04 — Упаковка",
     category: "Полиграфия · 2024",
-    image: "images/work4.jpg"
+    image: "images/work4.png"
   }
 ];
 
